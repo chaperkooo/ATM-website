@@ -6,6 +6,8 @@ Robocze repozytorium nowej strony ATM. Szablon działa w całości bez internetu
 
 Otwórz plik `site/index.html` w przeglądarce (podwójne kliknięcie). Nic nie trzeba instalować.
 
+Podgląd w aplikacji Claude albo na GitHubie pokazuje sam plik HTML, bez stylów i zdjęć z folderu `site/assets/`. Do takiego podglądu służy folder `podglad/`: każda strona to jeden samodzielny plik ze stylami, fontami i zdjęciami w środku (np. `podglad/index.html`). Generator tworzy go razem z `site/`.
+
 ## Jak zmienić treść
 
 1. Edytuj dane w `src/data/` (kategorie, produkty, dane firmy, pliki do pobrania) albo teksty w `src/build.mjs`.

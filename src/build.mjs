@@ -639,3 +639,24 @@ const redirects = [
 writeFileSync(join(root, "docs/przekierowania.csv"), "stary,nowy\n" + redirects.map((r) => r.join(",")).join("\n") + "\n");
 
 console.log(`Zbudowano ${strony.length} stron w site/: ${strony.join(", ")}`);
+
+// ---------- Wersja podglądowa: każda strona jako jeden samodzielny plik ----------
+// Do podglądu w aplikacjach, które otwierają sam plik HTML bez folderu assets/.
+import { mkdirSync, readdirSync } from "node:fs";
+const pod = join(root, "podglad");
+mkdirSync(pod, { recursive: true });
+const mime = { webp: "image/webp", png: "image/png", jpg: "image/jpeg", woff2: "font/woff2" };
+const dataUri = (rel) => {
+  const ext = rel.split(".").pop();
+  return `data:${mime[ext]};base64,${readFileSync(join(out, rel)).toString("base64")}`;
+};
+let css = readFileSync(join(out, "assets/css/atm.css"), "utf8").replace(/url\("\.\.\/(fonts\/[^"]+)"\)/g, (m, f) => `url("${dataUri("assets/" + f)}")`);
+const js = readFileSync(join(out, "assets/js/atm.js"), "utf8");
+for (const plik of readdirSync(out).filter((f) => f.endsWith(".html"))) {
+  let h = readFileSync(join(out, plik), "utf8");
+  h = h.replace('<link rel="stylesheet" href="assets/css/atm.css">', () => `<style>${css}</style>`);
+  h = h.replace('<script src="assets/js/atm.js" defer></script>', () => `<script>${js}</script>`);
+  h = h.replace(/(src|href|data-src)="(assets\/img\/[^"]+)"/g, (m, a, p) => `${a}="${dataUri(p)}"`);
+  writeFileSync(join(pod, plik), h);
+}
+console.log("Wersja podglądowa: podglad/*.html");
