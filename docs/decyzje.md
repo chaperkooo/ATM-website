@@ -1,0 +1,1 @@
+- 2026-12-10 — Etap 0–1: inwentaryzacja starej strony (sklep Shoper, ok. 3 400 produktów, 249 kategorii, 5 języków), szkic kontekstu marki. Pytania o zakres czekają na decyzję.
