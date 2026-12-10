@@ -1,6 +1,7 @@
 import re,base64,sys,os
 nm='/home/claude/build/atm-szablony/node_modules/'
-sets={'A':[('@fontsource-variable/sofia-sans','index.css'),('@fontsource-variable/sofia-sans-condensed','index.css')],
+sets={'D':[('@fontsource-variable/sora','index.css')],
+'A':[('@fontsource-variable/sofia-sans','index.css'),('@fontsource-variable/sofia-sans-condensed','index.css')],
 'B':[('@fontsource/young-serif','400.css'),('@fontsource-variable/hanken-grotesk','index.css')],
 'C':[('@fontsource/ibm-plex-sans','400.css'),('@fontsource/ibm-plex-sans','600.css'),('@fontsource/ibm-plex-sans-condensed','600.css'),('@fontsource/ibm-plex-mono','400.css')]}
 for k,lst in sets.items():

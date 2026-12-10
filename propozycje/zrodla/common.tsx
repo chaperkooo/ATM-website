@@ -4,7 +4,7 @@ export const im = (k: string) => IMG[k];
 export function Strip({ litera, nazwa, tlo, kolor }: { litera: string; nazwa: string; tlo: string; kolor: string }) {
   return (
     <div style={{ background: tlo, color: kolor, font: "500 13px/1.4 system-ui, sans-serif", padding: "8px max(5vw,16px)", display: "flex", gap: 16, flexWrap: "wrap", justifyContent: "space-between" }}>
-      <span>Propozycja {litera} z 3: {nazwa}</span>
+      <span>Propozycja {litera}: {nazwa}</span>
       <span>Treści i zdjęcia z atm.info.pl. Partnerzy i formularz są przykładowe.</span>
     </div>
   );
