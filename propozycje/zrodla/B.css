@@ -1,0 +1,52 @@
+/* VOICE spokojny, domowy, ale konkretny. IDEA katalog wnętrz: każde pomieszczenie ma własne pole koloru jak próbnik farby.
+   PICTURE duży produkt wycięty na pełnym polu koloru, przełączany kartami pomieszczeń. COLOUR pola pokoi (szałwia, lawenda, stal, piasek), atrament #1f2a2e, zieleń ATM #00792f do działań.
+   TYPE Young Serif (nagłówki) + Hanken Grotesk. LAYOUT pełne pasy, tekst po lewej i obraz bez ramki, indeks kategorii jako lista tekstowa. */
+.B{--ink:#1f2a2e;--z:#00792f;--tlo:#f4f5f2;background:var(--tlo);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.B h1,.B h2,.B h3{font-family:"Young Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+.B :where(a){color:inherit}.B :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.b-top{display:flex;align-items:center;gap:16px 32px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--tlo)}
+.b-top nav{flex:1;display:flex;gap:4px 24px;flex-wrap:wrap}.b-top nav a{text-decoration:none;padding:10px 0;font-weight:500}.b-top nav a:hover{text-decoration:underline}
+.b-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600}
+.b-btn--z{background:var(--z);border-color:var(--z);color:#fff}.b-btn--z:hover{background:#005c23}
+.b-btn--c{background:var(--ink);color:#fff}.b-btn--c:hover{background:#000}
+.b-hero{transition:background-color .5s ease;padding:24px max(5vw,16px) 0}
+.b-tabs{display:flex;gap:6px;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+.b-tabs button{min-height:44px;padding:0 18px;border-radius:4px;border:1.5px solid #1f2a2e55;background:transparent;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
+.b-tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.b-tabs button:hover{border-color:var(--ink)}
+.b-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) 0 clamp(32px,5vw,72px)}
+.b-panel__txt,.b-panel__img img{animation:b-in .45s ease both}
+@keyframes b-in{from{opacity:0;transform:translateY(8px)}}
+.b-haslo{margin:0 0 14px;font-weight:600}
+.b-panel h1{font-size:clamp(32px,4vw,54px)}
+.b-panel ul{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.b-panel li{padding-left:22px;position:relative}.b-panel li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--ink)}
+.b-cta{display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap;margin-top:30px}
+.b-link{font-weight:600}
+.b-panel__img{margin:0;display:grid;justify-items:center}
+.b-panel__img img{width:min(100%,520px);aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}
+.b-panel__img figcaption{font-size:14px;margin-top:6px}
+.b-gdzie{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);padding:clamp(40px,6vw,88px) max(5vw,16px);max-width:1340px;margin:auto}
+.b-gdzie h2,.b-futura h2,.b-kat h2,.b-pro h2{font-size:clamp(30px,3.6vw,46px)}
+.b-gdzie p{max-width:32em}
+.b-sel{display:grid;gap:6px;font-weight:600;max-width:280px;margin-top:20px}
+.b-sel select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--ink);background:#fff;color:var(--ink)}
+.b-uw{font-size:14px;color:#56625f}
+.b-partnerzy{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.b-partnerzy li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) auto;gap:12px;align-items:center;padding:18px 0;border-bottom:1px solid #1f2a2e33}
+.b-p__m{font:400 24px/1.1 "Young Serif",serif}
+.b-status{font-size:14px;font-weight:600;padding:4px 12px;border-radius:4px;white-space:nowrap}
+.b-status--gold{background:#e9d48f}.b-status--silver{background:#dfe3e4}.b-status--brown{background:#dcc3ad}
+.b-futura{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(40px,6vw,88px) max(5vw,16px);background:#fff}
+.b-futura img{width:100%;max-width:560px;justify-self:center}
+.b-futura p{max-width:32em;margin:20px 0 28px}
+.b-kat{padding:clamp(40px,6vw,88px) max(5vw,16px);max-width:1340px;margin:auto}
+.b-kat__siatka{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin-top:32px}
+.b-kat h3{font-size:22px;padding-bottom:10px;border-bottom:1.5px solid var(--ink)}
+.b-kat ul{list-style:none;margin:10px 0 0;padding:0}.b-kat li a{display:block;padding:5px 0;text-decoration:none}.b-kat li a:hover{text-decoration:underline}
+.b-pro{display:flex;gap:24px 48px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:clamp(40px,5vw,72px) max(5vw,16px);background:#c9d6c6}
+.b-pro p{max-width:36em}.b-pro__k{display:flex;gap:12px;flex-wrap:wrap}
+.b-stopka{display:flex;gap:10px 32px;flex-wrap:wrap;align-items:center;padding:24px max(5vw,16px);background:var(--ink);color:#c8d0cd;font-size:14px}
+@media (max-width:860px){.b-panel,.b-gdzie,.b-futura{grid-template-columns:minmax(0,1fr)}.b-kat__siatka{grid-template-columns:repeat(2,minmax(0,1fr))}.b-panel__img{order:-1}.b-panel__img img{width:min(80%,360px)}}
+@media (max-width:560px){.b-kat__siatka{grid-template-columns:minmax(0,1fr)}.b-partnerzy li{grid-template-columns:minmax(0,1fr) auto}.b-partnerzy li>span:nth-child(2){grid-column:1/-1;grid-row:2;font-size:15px}.b-top nav{order:3;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){.b-panel__txt,.b-panel__img img{animation:none}.b-hero{transition:none}}

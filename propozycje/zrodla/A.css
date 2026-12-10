@@ -1,0 +1,75 @@
+/* VOICE rzeczowy, warsztatowy. IDEA strona jak elewacja zabudowy: fronty, szczeliny 3 mm, korpus w kolorze antracyt P32.
+   PICTURE szafka z trzema szufladami, górna wysuwa się i domyka cicho. COLOUR płyta #d8d1c4, antracyt #35373b, biel frontów, zieleń obrzeża #009640.
+   TYPE Sofia Sans Condensed (nagłówki) + Sofia Sans. LAYOUT siatka frontów zamiast kart. */
+.A{--plyta:#d8d1c4;--antr:#35373b;--ink:#1d1d1b;--ziel:#009640;--zielc:#00702f;--front:#fbfbf9;background:#fff;color:var(--ink);font:17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+.A h1,.A h2,.A h3{font-family:"Sofia Sans Condensed","Sofia Sans",sans-serif;font-weight:800;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.01em}
+.A :where(a){color:inherit}
+.A :focus-visible{outline:3px solid var(--ziel);outline-offset:2px}
+.a-top{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:6px solid var(--ziel);background:var(--front)}
+.a-top nav{display:flex;gap:4px 22px;flex-wrap:wrap;flex:1;font-weight:600}
+.a-top nav a{text-decoration:none;padding:10px 0}
+.a-top nav a:hover{color:var(--zielc)}
+.a-tel{display:inline-flex;gap:8px;align-items:center;font-weight:700;text-decoration:none}
+.a-hero-pas{background:var(--plyta);background-image:radial-gradient(#00000014 1px,transparent 1.4px),radial-gradient(#ffffff40 1px,transparent 1.4px);background-size:7px 7px,11px 11px}
+.a-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,72px);padding:clamp(32px,6vw,80px) max(5vw,16px);align-items:center;max-width:1320px;margin:auto}
+.a-hero h1{font-size:clamp(46px,6.4vw,92px)}
+.a-hero p{max-width:34em;margin:22px 0 0}
+.a-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.a-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);font-weight:700;text-decoration:none;border-radius:2px}
+.a-btn--g{background:var(--zielc);border-color:var(--zielc);color:#fff}
+.a-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.a-szafka{margin:0}
+.a-korpus{position:relative;background:var(--antr);padding:14px;display:grid;grid-template-rows:1fr 1fr 1.25fr;gap:4px;aspect-ratio:1/1;overflow:hidden;box-shadow:0 26px 0 -14px #0000002e;border-radius:2px}
+.a-wnetrze{position:absolute;inset:14px 14px auto 14px;height:calc((100% - 36px)*.3);background:#fff;display:flex;align-items:center;gap:4%;padding:0 4%;overflow:hidden}
+.a-wnetrze img{height:118%;width:auto;mix-blend-mode:multiply;margin-left:-4%}
+.a-wnetrze dl{margin:0;display:grid;gap:2px;font-size:15px}
+.a-wnetrze dt{color:#5a5a55;font-size:13px}.a-wnetrze dd{margin:0;font-weight:800;font-family:"Sofia Sans Condensed",sans-serif;font-size:clamp(18px,2vw,26px);line-height:1}
+.a-front{position:relative;background:var(--front);border-radius:1px;box-shadow:inset 0 -2px 0 #00000014;z-index:1}
+.a-front--1{transform:translateX(calc(100% + 16px));transition:transform .8s cubic-bezier(.3,.1,.2,1)}
+.a-front--1.jest-zamknieta{transform:none;transition:transform 1.6s cubic-bezier(.15,.9,.1,1)}
+.a-uchwyt{position:absolute;left:50%;top:18px;width:28%;height:6px;transform:translateX(-50%);background:var(--antr);border-radius:3px}
+.a-szafka figcaption{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-top:18px;font-size:15px}
+.a-szafka button{min-height:44px;padding:0 16px;border:2px solid var(--ink);background:transparent;font:inherit;font-weight:700;cursor:pointer;border-radius:2px}
+.a-szafka button:hover{background:var(--ink);color:#fff}
+.a-sek{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.a-sek>*{max-width:1240px;margin-inline:auto}
+.a-sek--plyta{background:var(--plyta);background-image:radial-gradient(#00000014 1px,transparent 1.4px),radial-gradient(#ffffff40 1px,transparent 1.4px);background-size:7px 7px,11px 11px}
+.a-sek__glowa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:32px}
+.a-sek__glowa h2{font-size:clamp(32px,4vw,52px)}
+.a-sek__glowa p{margin:0;max-width:36em}
+.a-dowody{width:100%;border-collapse:collapse;background:#f1efea;font-size:16px}
+.a-dowody th,.a-dowody td{text-align:left;padding:16px 18px;border-bottom:3px solid #fff;vertical-align:top}
+.a-dowody thead th{font-size:14px;color:#5a5a55;font-weight:600}
+.a-dowody tbody th{font-weight:800;font-family:"Sofia Sans Condensed",sans-serif;font-size:20px}
+.a-dowody a{display:inline-flex;gap:8px;align-items:center;color:var(--zielc);font-weight:700;text-decoration:none}
+.a-dowody a:hover{text-decoration:underline}
+.a-przyp{margin-top:22px;max-width:44em;padding-left:18px;border-left:6px solid var(--ziel)}
+.a-zabudowa{list-style:none;padding:14px;margin:0 auto;background:var(--antr);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.a-zabudowa a{position:relative;display:grid;grid-template-rows:auto auto 1fr;background:var(--front);padding:26px 22px 22px;text-decoration:none;min-height:100%;transition:background .2s}
+.a-zabudowa a::before{content:"";position:absolute;top:10px;left:50%;width:22%;height:5px;transform:translateX(-50%);background:#c9c6be;border-radius:3px}
+.a-zabudowa a:hover{background:#fff}.a-zabudowa a:hover::before{background:var(--ziel)}
+.a-zabudowa img{width:62%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;justify-self:center;margin:6px 0 10px}
+.a-zab__n{font:800 23px/1.05 "Sofia Sans Condensed",sans-serif}
+.a-zab__s{font-size:14px;color:#55554f;margin-top:6px}
+.a-systemy{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:var(--antr);padding:4px}
+.a-systemy article{background:var(--front);padding:18px}
+.a-systemy img{width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}
+.a-systemy h3{font-size:26px;margin-top:8px}.a-systemy p{font-size:15px;margin:8px 0 0}
+.a-fakt{color:var(--zielc);font-weight:800}
+.a-pliki{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}
+.a-pliki h2{font-size:clamp(32px,4vw,52px)}.a-pliki p{max-width:30em}
+.a-pliki dl{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--antr);padding:4px}
+.a-pliki dl div{background:var(--front);padding:18px}
+.a-pliki dt{font-size:14px;color:#55554f}.a-pliki dd{margin:4px 0 0;font:800 48px/1 "Sofia Sans Condensed",sans-serif}
+.a-firmy{background:var(--antr);color:#f3f1ec;padding:clamp(40px,6vw,88px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;border-top:6px solid var(--ziel)}
+.a-firmy h2{font-size:clamp(32px,4vw,52px)}.a-firmy__kont{line-height:1.8;color:#d7d4cd}
+.a-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.a-form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.a-form .pelna,.a-form .stan,.a-form button{grid-column:1/-1}
+.a-form input,.a-form textarea{font:inherit;font-size:16px;padding:12px;border:0;border-radius:2px;background:var(--front);color:var(--ink);min-height:48px}
+.a-form button{justify-self:start;min-height:50px;padding:0 26px;background:var(--ziel);color:#fff;border:0;font:inherit;font-weight:800;cursor:pointer;border-radius:2px}
+.a-form button:hover{background:#00b04b}.stan{margin:0;min-height:1.5em;color:#cfe9d7}
+.a-stopka{display:flex;gap:12px 32px;flex-wrap:wrap;align-items:center;padding:22px max(5vw,16px);background:var(--ink);color:#bdb9b0;font-size:14px}
+@media (max-width:900px){.a-hero,.a-sek__glowa,.a-pliki,.a-firmy{grid-template-columns:minmax(0,1fr)}.a-systemy{grid-template-columns:repeat(2,minmax(0,1fr))}.a-zabudowa{grid-template-columns:repeat(2,minmax(0,1fr))}.a-pliki dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.a-zabudowa{grid-template-columns:minmax(0,1fr);padding:8px}.a-form{grid-template-columns:minmax(0,1fr)}.a-dowody thead{display:none}.a-dowody tr{display:grid;padding:10px 0;border-bottom:3px solid #fff}.a-dowody th,.a-dowody td{border:0;padding:4px 16px}.a-wnetrze dt{display:none}.a-wnetrze dd{font-size:16px}.a-wnetrze dl{gap:4px}.a-top nav{order:3;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){.a-front--1,.a-front--1.jest-zamknieta{transition:none}}
