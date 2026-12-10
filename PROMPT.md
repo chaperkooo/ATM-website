@@ -35,25 +35,23 @@ Jesteś zespołem złożonym z: strategy produktu/marketingu, copywritera piszą
 
 Skille z `coreyhaines31/marketingskills` czytają najpierw `.agents/product-marketing.md` — dlatego etap 1 jest obowiązkowy przed tekstami.
 
-## Stack (offline)
+## Stack (offline) — stan na 2026-12-10
 
-- Projekt Vite + React + TypeScript + Tailwind + shadcn/ui wg `web-artifacts-builder`.
-- Dwa wyniki budowania:
-  - `dist/bundle.html` — **jeden samowystarczalny plik** (CSS, JS, fonty i obrazy osadzone) do podglądu offline i wysyłki do akceptacji;
-  - `dist/site/` — statyczne podstrony z prawdziwymi URL-ami (`/oferta/`, `/kontakt/`…) gotowe na hosting docelowy.
-- Routing w bundlu: hash (`#/oferta`); w wersji statycznej: prerender każdej podstrony do własnego `index.html`.
-- Formularz kontaktowy offline: walidacja po stronie klienta + `mailto:` jako fallback; backend podepniemy przy wdrożeniu.
-- Skrypty: `npm run dev`, `npm run build`, `npm run bundle`, `npm run check` (lint + typy + test linków).
+- Czysty HTML + jeden plik CSS + mały skrypt JS, bez bibliotek i bez CDN. Strona otwiera się podwójnym kliknięciem w `site/index.html`.
+- Strony składa generator `src/build.mjs` (Node, zero zależności) z danych w `src/data/*.json`. Po zmianie danych: `node src/build.mjs`.
+- Zamiast React + bundla z `web-artifacts-builder` wybraliśmy statyczny HTML: szablon ma działać z `file://`, być łatwy do edycji i do przeniesienia na dowolny CMS lub sklep.
+- Wszystkie adresy w szablonie są testowe (`atm.test`, `kontakt@atm.test`, linki social `#`), żeby nic nie łączyło się z internetem. Prawdziwe wartości są w `src/data/firma.json` → `_docelowo`.
+- Formularz: walidacja w przeglądarce + otwarcie wiadomości w programie pocztowym (`mailto:`); wysyłka przez serwer przy wdrożeniu.
 
 ## Struktura repo
 
 ```
 .claude/skills/       skille (impeccable + marketingskills)
+src/build.mjs         generator stron
+src/data/             dane: kategorie, produkty, firma, pliki do pobrania
+site/                 gotowa strona offline (otwórz site/index.html)
 .agents/              kontekst produktu dla skilli marketingowych
 docs/                 stara strona, mapa, braki, decyzje, checklista
-content/              teksty podstron w Markdown (źródło prawdy dla copy)
-src/                  kod strony
-public/fonts|img/     zasoby lokalne
 PRODUCT.md DESIGN.md  kontekst dla impeccable
 ```
 

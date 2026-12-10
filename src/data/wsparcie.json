@@ -1,0 +1,38 @@
+{
+  "_opis": "Pliki z obecnej atm.info.pl (2026-12-10). Ścieżki względem site/pliki/<folder>/.",
+  "katalogi": [
+    { "nazwa": "Katalog pełny ATM", "plik": "ATM_catalog_full.pdf" },
+    { "nazwa": "Uchwyty", "plik": "ATM_catalog_handles.pdf" },
+    { "nazwa": "Prowadnice", "plik": "ATM_catalog_prowadnice.pdf" },
+    { "nazwa": "FUTURA", "plik": "ATM_catalog_futura.pdf" },
+    { "nazwa": "Premium-Box", "plik": "ATM_catalog_premiumbox.pdf" },
+    { "nazwa": "SYMPHONY — garderoba", "plik": "ATM_catalog_symphony.pdf" },
+    { "nazwa": "Akcesoria kuchenne", "plik": "ATM_catalog_akcesoria-kuchenne.pdf" },
+    { "nazwa": "STELARIS — nogi i stelaże", "plik": "ATM_stelaris.pdf" }
+  ],
+  "instrukcje": [
+    { "nazwa": "DiBOX", "plik": "DiBOX_instrukcja.zip" },
+    { "nazwa": "FUTURA", "plik": "FUTURA_instrukcja.zip" },
+    { "nazwa": "FUTURA EVO", "plik": "FUTURA_evo_instrukcja.zip" },
+    { "nazwa": "Premium-Box", "plik": "PREMIUM-BOX_instrukcja.zip" },
+    { "nazwa": "Prowadnice", "plik": "PROWADNICE_instrukcja.pdf" },
+    { "nazwa": "SmartPush", "plik": "SMARTPUSH_instrukcja.pdf" },
+    { "nazwa": "Suplimo", "plik": "SUPLIMO_manual.pdf" },
+    { "nazwa": "SYMPHONY", "plik": "SYMPHONY_manual.pdf" }
+  ],
+  "certyfikaty": [
+    { "nazwa": "Prowadnica PK-007", "plik": "Certyfikat_PK-007.pdf" },
+    { "nazwa": "Prowadnica PK-130", "plik": "Certyfikat_PK-130.pdf" },
+    { "nazwa": "Premium-Box", "plik": "Certyfikat_Premium-Box.pdf" },
+    { "nazwa": "Zawiasy serii S", "plik": "Certyfikat_Zawiasy_serii_S.zip" },
+    { "nazwa": "Szyna wieszakowa ZM-295", "plik": "Certyfikat_Szyna-ZM-295-wieszakowa.pdf" },
+    { "nazwa": "Zawieszka ZM-278", "plik": "Certyfikat_zawieszka_ZM-278.pdf" },
+    { "nazwa": "Kółka meblowe", "plik": "Certyfikat_kolka-meblowe.pdf" },
+    { "nazwa": "Rolka meblowa", "plik": "Certyfikat_rolka-meblowa.pdf" },
+    { "nazwa": "Atest szyny montażowej", "plik": "Atest_szyna_montazowa.pdf" },
+    { "nazwa": "MAXCLEAN — karta charakterystyki", "plik": "MAXCLEAN_Karta_charakterystyki.pdf" },
+    { "nazwa": "MAXFINISH — karta charakterystyki", "plik": "MAXFINISH_Karta_charakterystyki.pdf" },
+    { "nazwa": "MAXGRIP — karta techniczna", "plik": "MAXGRIP_Karta_techniczna.pdf" }
+  ],
+  "bryly": ["FUTURA", "Garderoba SYMPHONY", "Kątownik KN-375", "Kosze na śmieci WS-500", "Podnośnik SkyUp", "Premium-Box", "Prowadnice", "Suplimo", "Zawiasy DS/XS"]
+}

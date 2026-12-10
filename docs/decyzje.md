@@ -1,1 +1,5 @@
 - 2026-12-10 — Etap 0–1: inwentaryzacja starej strony (sklep Shoper, ok. 3 400 produktów, 249 kategorii, 5 języków), szkic kontekstu marki. Pytania o zakres czekają na decyzję.
+- 2026-12-10 — Zakres: samodzielny szablon offline (bez Shopera). Tylko PL na start. Profil firmy opisany neutralnie do czasu potwierdzenia (producent / marka / dystrybutor).
+- 2026-12-10 — Technologia: statyczny HTML + CSS + JS z generatorem `src/build.mjs`, zamiast Reacta z web-artifacts-builder — działa z `file://` i łatwo go przenieść.
+- 2026-12-10 — Wszystkie adresy w szablonie testowe (`atm.test`), linki social wyłączone (`#`) — na prośbę właściciela, żeby nic nie łączyło się z siecią.
+- 2026-12-10 — Kierunek wizualny: karta katalogowa / rysunek techniczny. Czerń i zieleń z logo (#009640), białe tła pod zdjęcia produktów, chłodna szarość płyty. Jeden krój: Archivo (zmienna szerokość). Wyróżnik: hero z liniami wymiarowymi szuflady FUTURA.

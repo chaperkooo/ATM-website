@@ -1,0 +1,84 @@
+{
+  "_opis": "Dane z obecnej atm.info.pl (2026-12-10). Partnerzy to wpisy PRZYKŁADOWE — prawdziwa lista do uzupełnienia przez ATM.",
+  "nazwa": "ATM Akcesoria meblowe",
+  "adres": "ul. Przemysłowa 7",
+  "telefon": "+48 12 356-46-46",
+  "email": "kontakt@atm.test",
+  "godziny": "Pon.–pt. 8:00–16:00",
+  "social": [
+    {
+      "nazwa": "Facebook",
+      "url": "#"
+    },
+    {
+      "nazwa": "Instagram",
+      "url": "#"
+    },
+    {
+      "nazwa": "Pinterest",
+      "url": "#"
+    }
+  ],
+  "partnerzy": [
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Kraków",
+      "kraj": "Polska",
+      "status": "Gold"
+    },
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Warszawa",
+      "kraj": "Polska",
+      "status": "Silver"
+    },
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Poznań",
+      "kraj": "Polska",
+      "status": "Brown"
+    },
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Gdańsk",
+      "kraj": "Polska",
+      "status": "Silver"
+    },
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Lwów",
+      "kraj": "Ukraina",
+      "status": "Gold"
+    },
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Wilno",
+      "kraj": "Litwa",
+      "status": "Silver"
+    },
+    {
+      "nazwa": "Nazwa partnera",
+      "adres": "ulica i numer",
+      "miasto": "Ryga",
+      "kraj": "Łotwa",
+      "status": "Brown"
+    }
+  ],
+  "_docelowo": {
+    "domena": "atm.info.pl",
+    "email": "kontakt@atm.info.pl",
+    "social": [
+      "https://www.facebook.com/ATMakcesoria",
+      "https://www.instagram.com/pl.atm/",
+      "https://pinterest.com/pl.atm.info"
+    ],
+    "uwaga": "Prawdziwe adresy. Szablon używa testowych (atm.test, #), żeby nic nie łączyło się z internetem. Podmienić przy publikacji."
+  },
+  "domena": "https://atm.test/"
+}

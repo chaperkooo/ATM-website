@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt — ATM Akcesoria meblowe</title>
+<meta name="description" content="Telefon, e-mail i formularz zapytania ofertowego ATM. Pracujemy od poniedziałku do piątku w godzinach 8:00–16:00.">
+<meta property="og:title" content="Kontakt — ATM Akcesoria meblowe">
+<meta property="og:description" content="Telefon, e-mail i formularz zapytania ofertowego ATM. Pracujemy od poniedziałku do piątku w godzinach 8:00–16:00.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/img/marka/favicon.png">
+<link rel="stylesheet" href="assets/css/atm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ATM Akcesoria meblowe","url":"https://atm.test/","logo":"https://atm.test/assets/img/marka/atm-logo-240.png","email":"kontakt@atm.test","telephone":"+48 12&nbsp;356-46-46"}</script>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="index.html" aria-label="ATM — strona główna">
+      <img src="assets/img/marka/atm-logo.webp" alt="ATM" width="480" height="112">
+    </a>
+    <p class="top__claim">Okucia na miarę Twoich mebli</p>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="top__nav" aria-label="Główne"><ul><li><a href="oferta.html">Oferta</a></li><li><a href="wsparcie.html">Do pobrania</a></li><li><a href="gdzie-kupic.html">Gdzie kupić</a></li><li><a href="o-firmie.html">O&nbsp;firmie</a></li><li><a href="kontakt.html" aria-current="page">Kontakt</a></li></ul></nav>
+  </div>
+</header>
+<nav class="crumbs wrap" aria-label="Okruszki"><ol><li><a href="index.html">Strona główna</a></li><li aria-current="page">Kontakt</li></ol></nav>
+<main id="tresc">
+
+<section class="section section--first">
+  <div class="wrap contact">
+    <div>
+      <h1>Kontakt</h1>
+      <p class="lead measure">Zadzwoń lub napisz. Odpowiadamy w&nbsp;dni robocze, od poniedziałku do piątku w&nbsp;godzinach 8:00–16:00.</p>
+      <dl class="contact__data">
+        <div><dt>Telefon</dt><dd><a href="tel:+48123564646">+48 12&nbsp;356-46-46</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:kontakt@atm.test">kontakt@atm.test</a></dd></div>
+        <div><dt>Adres</dt><dd>ul. Przemysłowa 7<br><mark class="todo" title="Do uzupełnienia przez ATM">kod pocztowy i&nbsp;miejscowość</mark></dd></div>
+        <div><dt>Godziny pracy</dt><dd>Pon.–pt. 8:00–16:00</dd></div>
+      </dl>
+    </div>
+    <form class="form" id="zapytanie" data-form novalidate>
+      <h2>Zapytanie ofertowe</h2>
+      <p>Wiadomość otworzy się w&nbsp;Twoim programie pocztowym. <mark class="todo" title="Do uzupełnienia przez ATM">docelowo: wysyłka przez serwer</mark></p>
+      <label class="field"><span>Imię i&nbsp;nazwisko</span><input name="imie" autocomplete="name"></label>
+      <label class="field"><span>Firma</span><input name="firma" autocomplete="organization"></label>
+      <label class="field"><span>E-mail <em>(wymagany)</em></span><input name="email" type="email" autocomplete="email" required aria-describedby="err-email"><small class="field__err" id="err-email" hidden>Wpisz adres e-mail, na który mamy odpowiedzieć, np. jan@firma.test.</small></label>
+      <label class="field"><span>Telefon</span><input name="telefon" type="tel" autocomplete="tel"></label>
+      <label class="field"><span>Temat</span>
+        <select name="temat"><option>Zapytanie o&nbsp;produkt</option><option>Współpraca handlowa</option><option>Pytanie techniczne</option><option>Reklamacja</option><option>Inne</option></select>
+      </label>
+      <label class="field"><span>Kod lub nazwa produktu</span><input name="produkt"></label>
+      <label class="field"><span>Wiadomość <em>(wymagana)</em></span><textarea name="tresc" rows="6" required aria-describedby="err-tresc"></textarea><small class="field__err" id="err-tresc" hidden>Napisz, czego potrzebujesz: produkty, ilości, termin.</small></label>
+      <label class="check"><input type="checkbox" name="rodo" required aria-describedby="err-rodo"> <span>Zgadzam się na przetwarzanie moich danych w&nbsp;celu odpowiedzi na zapytanie. <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></label>
+      <small class="field__err" id="err-rodo" hidden>Zaznacz zgodę, żebyśmy mogli odpowiedzieć.</small>
+      <button class="btn btn--primary" type="submit">Wyślij zapytanie</button>
+      <p class="form__ok" hidden data-ok role="status">Otworzyliśmy wiadomość w&nbsp;programie pocztowym. Wyślij ją stamtąd, a&nbsp;odpowiemy na adres z&nbsp;formularza.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img src="assets/img/marka/atm-logo.webp" alt="ATM" width="240" height="56" loading="lazy">
+      <p>ATM Akcesoria meblowe</p>
+    </div>
+    <address class="foot__contact">
+      <p>ul. Przemysłowa 7 <mark class="todo" title="Do uzupełnienia przez ATM">kod pocztowy i&nbsp;miejscowość</mark></p>
+      <p><a href="tel:+48123564646">+48 12&nbsp;356-46-46</a></p>
+      <p><a href="mailto:kontakt@atm.test">kontakt@atm.test</a></p>
+      <p>Pon.–pt. 8:00–16:00</p>
+    </address>
+    <nav class="foot__nav" aria-label="Stopka">
+      <ul>
+        <li><a href="oferta.html">Oferta</a></li>
+        <li><a href="wsparcie.html">Katalogi, instrukcje, certyfikaty</a></li>
+        <li><a href="gdzie-kupic.html">Gdzie kupić</a></li>
+        <li><a href="o-firmie.html">O&nbsp;firmie</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li>
+      </ul>
+      <ul>
+        <li><a href="polityka-prywatnosci.html">Polityka prywatności i&nbsp;cookies</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot__legal"><p>© ATM 2026. <mark class="todo" title="Do uzupełnienia przez ATM">pełna nazwa firmy, NIP, KRS</mark></p></div>
+</footer>
+<script src="assets/js/atm.js" defer></script>
+</body>
+</html>

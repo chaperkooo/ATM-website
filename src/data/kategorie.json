@@ -1,0 +1,135 @@
+{
+  "_opis": "Drzewo kategorii przepisane z menu obecnej atm.info.pl (2026-12-10). 'stary' = adres na starej stronie, do przekierowań 301.",
+  "obszary": [
+    {
+      "id": "kuchnia",
+      "nazwa": "Kuchnia",
+      "opis": "Kosze cargo, systemy koszy narożnych, kosze na śmieci i wkłady do szuflad.",
+      "zdjecie": "kosz-na-mieci-do-szuflady-atm-ws-500-60-1x15l-2x7l-t32.webp",
+      "kategorie": [
+        { "nazwa": "Carga Mini", "stary": "/carga-mini.html" },
+        { "nazwa": "Norma", "stary": "/norma.html" },
+        { "nazwa": "Verto", "stary": "/verto.html" },
+        { "nazwa": "Suplimo", "stary": "/suplimo.html" },
+        { "nazwa": "Kosze na śmieci", "stary": "/kosze-na-smieci.html" },
+        { "nazwa": "Kosze narożne", "stary": "/kosze-narozne.html" },
+        { "nazwa": "Organizery szuflad", "stary": "/organizery-szuflad.html" },
+        { "nazwa": "Wkłady szufladowe", "stary": "/wklady-szufladowe.html" }
+      ]
+    },
+    {
+      "id": "szuflady",
+      "nazwa": "Szuflady i prowadnice",
+      "opis": "Systemy szuflad z cichym domykiem i prowadnice do każdego rodzaju zabudowy.",
+      "zdjecie": "dibox-16mm-pk-900-h89-l-500-antracyt.webp",
+      "kategorie": [
+        { "nazwa": "FUTURA", "stary": "/futura.html" },
+        { "nazwa": "FUTURA EVO", "stary": "/futura-evo.html" },
+        { "nazwa": "Premium-Box", "stary": "/premiumbox.html" },
+        { "nazwa": "DiBOX", "stary": "/dibox.html" },
+        { "nazwa": "Prowadnice dolnego montażu", "stary": "/dolnego-montazu.html" },
+        { "nazwa": "Prowadnice kulkowe", "stary": "/kulkowe.html" },
+        { "nazwa": "Metalbox", "stary": "/metalbox.html" },
+        { "nazwa": "Prowadnice rolkowe", "stary": "/rolkowe.html" }
+      ]
+    },
+    {
+      "id": "zawiasy",
+      "nazwa": "Zawiasy, podnośniki i zamki",
+      "opis": "Zawiasy puszkowe z cichym domykiem, podnośniki do frontów uchylnych, zamki meblowe.",
+      "zdjecie": "zawias-puszk-atm-3d-tr-08-hydrauliczny.webp",
+      "kategorie": [
+        { "nazwa": "Zawiasy", "stary": "/zawiasy.html", "strona": "zawiasy.html" },
+        { "nazwa": "Podnośniki", "stary": "/podnosniki.html" },
+        { "nazwa": "Amortyzatory i odbojniki", "stary": "/amortyzatory-odbojniki.html" },
+        { "nazwa": "Zamki", "stary": "/zamki.html" },
+        { "nazwa": "Systemy przesuwne", "stary": "/systemy-przesuwne.html" }
+      ]
+    },
+    {
+      "id": "garderoba",
+      "nazwa": "Garderoba",
+      "opis": "Linia SYMPHONY, pantografy, kosze i wieszaki do szaf i garderób.",
+      "zdjecie": "pantograf-pg-210-60-83cm-g2-t2-g2-p2.webp",
+      "kategorie": [
+        { "nazwa": "Kosze", "stary": "/kosze.html" },
+        { "nazwa": "Pantografy", "stary": "/pantografy.html" },
+        { "nazwa": "Wieszaki do garderoby", "stary": "/wieszaki-do-garderoby.html" },
+        { "nazwa": "Rury i akcesoria (fi 16, fi 25, fi 50, owalny 30×15)", "stary": "/rury-i-akcesoria.html" },
+        { "nazwa": "Szyny montażowe", "stary": "/szyny-montazowe.html" }
+      ]
+    },
+    {
+      "id": "biuro",
+      "nazwa": "Biuro",
+      "opis": "Nogi do biurek, przepusty kablowe, półki pod klawiaturę i wózki pod komputer.",
+      "zdjecie": "przepust-kabla-metalowy-st-350-p1.webp",
+      "kategorie": [
+        { "nazwa": "Nogi do biurek", "stary": "/nogi-do-biurek.html" },
+        { "nazwa": "Organizery", "stary": "/organizery.html" },
+        { "nazwa": "Półki pod klawiaturę", "stary": "/polki-pod-klawiature" },
+        { "nazwa": "Przepusty", "stary": "/przepusty.html" },
+        { "nazwa": "Wózki pod komputer", "stary": "/wozki-pod-komputer.html" }
+      ]
+    },
+    {
+      "id": "tapicerowane",
+      "nazwa": "Łóżka i meble tapicerowane",
+      "opis": "Stelaże do łóżek i mechanizmy do mebli tapicerowanych.",
+      "zdjecie": "stela-ka-atm-ls-590-p2-1400x2000-bez-podno-nika-lunaro.webp",
+      "kategorie": [
+        { "nazwa": "Mechanizmy", "stary": "/mechanizmy.html" },
+        { "nazwa": "Stelaże do łóżek", "stary": "/stelaze-do-lozek.html" }
+      ]
+    },
+    {
+      "id": "uchwyty",
+      "nazwa": "Uchwyty i gałki",
+      "opis": "Uchwyty klasyczne, nowoczesne, krawędziowe i wpuszczane, profile GOLA, gałki i kołatki.",
+      "zdjecie": "ga-ka-gm-335-g5.webp",
+      "kategorie": [
+        { "nazwa": "Uchwyty klasyczne", "stary": "/pl/c/Klasyczne/230" },
+        { "nazwa": "Uchwyty nowoczesne", "stary": "/pl/c/Nowoczesne/231" },
+        { "nazwa": "Uchwyty standardowe", "stary": "/pl/c/Standardowe/232" },
+        { "nazwa": "Uchwyty wpuszczane", "stary": "/pl/c/Wpuszczane/233" },
+        { "nazwa": "Profile GOLA", "stary": "/pl/c/Profile-GOLA/234" },
+        { "nazwa": "Gałki", "stary": "/galki.html" },
+        { "nazwa": "Kołatki", "stary": "/kolatki.html" },
+        { "nazwa": "Wieszaki", "stary": "/wieszaki.html" },
+        { "nazwa": "Kratki wentylacyjne", "stary": "/kratki.html" }
+      ]
+    },
+    {
+      "id": "nogi",
+      "nazwa": "Nogi, nóżki i kółka",
+      "opis": "Nogi do stołów i stelaże do blatów, w tym linia STELARIS, nóżki meblowe, kółka i ślizgacze.",
+      "zdjecie": "noga-dn-810e-40x15-d600xh400-p2-stelaris.webp",
+      "kategorie": [
+        { "nazwa": "Nogi do stołu", "stary": "/do-stolu.html" },
+        { "nazwa": "Stelaże do blatów", "stary": "/stelarze-do-blatow.html" },
+        { "nazwa": "Nóżki", "stary": "/nozki.html" },
+        { "nazwa": "Nóżki meblowe", "stary": "/nozki-meblowe.hmtl" },
+        { "nazwa": "Kółka", "stary": "/pl/c/Kolka/135" },
+        { "nazwa": "Stópki i ślizgacze", "stary": "/stopki-i-slizgacze.html" }
+      ]
+    },
+    {
+      "id": "montaz",
+      "nazwa": "Montaż i łączenie",
+      "opis": "Złącza, kątowniki, kołki, wkręty, magnesy, zawieszki i system zawieszania szafek.",
+      "zdjecie": "z-cze-r-25-atm-z-cze-t-mn-217.webp",
+      "kategorie": [
+        { "nazwa": "Złącza", "stary": "/zlacza.html" },
+        { "nazwa": "Kątowniki", "stary": "/katowniki.html" },
+        { "nazwa": "Kołki drewniane", "stary": "/kolki-drewniane.html" },
+        { "nazwa": "Wkręty", "stary": "/wkrety.html" },
+        { "nazwa": "Magnesy", "stary": "/magnesy.html" },
+        { "nazwa": "Podpórki", "stary": "/podporki.html" },
+        { "nazwa": "Zawieszki", "stary": "/zawieszki.html" },
+        { "nazwa": "System zawieszania szafek", "stary": "/system-zawieszania-szafek.html" },
+        { "nazwa": "Listwy", "stary": "/pl/c/Listwy/136" },
+        { "nazwa": "Kleje i środki czyszczące", "stary": "/kleje-srodki-czyszczace.html" }
+      ]
+    }
+  ]
+}
