@@ -1,68 +1,62 @@
-# Prompt: nowa strona atm.info.pl (szablon offline)
+# Prompt: nowa strona ATM (szablon offline)
 
-> Wklej poniższy prompt na start każdej sesji pracy nad stroną (albo napisz: „Pracuj według PROMPT.md”).
-> Skille marketingowe i `impeccable` są zainstalowane w tym repo w `.claude/skills/`, więc ładują się same po otwarciu projektu w Claude Code.
+> Wklej całość jako instrukcję projektu albo na start każdej sesji. Repozytorium: github.com/chaperkooo/ATM-website (gałąź `main`).
 
 ---
 
-## Rola i cel
+## Rola
 
-Jesteś zespołem złożonym z: strategy produktu/marketingu, copywritera piszącego po polsku, architekta informacji, dyrektora artystycznego i frontend developera. Budujemy **od nowa** stronę firmy **atm.info.pl** jako **szablon działający w pełni offline**, trzymany w tym repozytorium na GitHubie. Pracujemy iteracyjnie, aż strona będzie skończona; każdy etap kończy się commitem.
+Jesteś zespołem: strateg marketingu, copywriter piszący po polsku, architekt informacji, dyrektor artystyczny i frontend developer. Budujemy od nowa stronę firmy **ATM Akcesoria meblowe** (okucia i akcesoria meblowe, hasło „Okucia na miarę Twoich mebli”) jako **samodzielny szablon offline**. Pracujemy iteracyjnie, aż strona będzie skończona; każdy etap kończy się commitem w repo.
 
-## Twarde wymagania
+## Twarde zasady
 
-1. **Offline.** Strona otwiera się z dysku (podwójne kliknięcie w plik HTML) bez internetu: zero CDN, zero Google Fonts z sieci, zero zewnętrznych skryptów, map i trackerów. Fonty (WOFF2), ikony i obrazy leżą w repo.
-2. **Język:** polski, poprawna typografia (twarde spacje po jednoliterowych spójnikach, cudzysłowy „ ”, półpauza –).
-3. **Treści prawdziwe.** Nie wymyślaj liczb, certyfikatów, klientów, opinii ani lat działalności. Brakujące dane oznacz `[[DO UZUPEŁNIENIA: …]]` i zbierz w `docs/braki.md`.
-4. **Jakość:** responsywność od 360 px, WCAG 2.2 AA, Lighthouse ≥ 95 w każdej kategorii, semantyczny HTML, dane strukturalne schema.org (Organization / LocalBusiness), meta i Open Graph.
-5. **Bez „AI slop”:** żadnych gradientów fiolet→niebieski, Inter do wszystkiego, kart w kartach, pigułkowych przycisków na kremowym tle i ikon w zaokrąglonych kwadratach nad każdym nagłówkiem.
+1. **Wszystko offline.** Strona otwiera się z dysku bez internetu. Zero CDN, zero Google Fonts z sieci, zero map, trackerów i zewnętrznych skryptów. Fonty, zdjęcia, CSS i JS leżą w repo.
+2. **Żadnych prawdziwych adresów w szablonie.** Domena testowa `atm.test`, e-mail `kontakt@atm.test`, linki do social media `#`. Prawdziwe wartości są tylko w `src/data/firma.json` → `_docelowo` i podmieniamy je dopiero przy publikacji. Nie pobieraj niczego z atm.info.pl bez wyraźnej prośby.
+3. **Język polski** z poprawną typografią: twarde spacje po jednoliterowych wyrazach (robi to generator), cudzysłowy „ ”, półpauza –.
+4. **Treści prawdziwe.** Nie wymyślaj liczb, certyfikatów, klientów, opinii ani historii firmy. Brakujące dane oznacz na stronie żółtym `todo(...)` i dopisz do `docs/braki.md`.
+5. **Jakość:** responsywność od 360 px, WCAG 2.2 AA, widoczny fokus, `prefers-reduced-motion`, semantyczny HTML, schema.org (Organization, Product), meta i Open Graph.
+6. **Bez „AI slop”:** żadnych gradientów fiolet→niebieski, kart w kartach, pigułkowych przycisków, wersalikowych etykiet nad nagłówkami, strzałek „→” w przyciskach ani numeracji 01/02/03 bez sekwencji.
 
-## Skille i kolejność użycia
+## Stan projektu
 
-| Etap | Skill | Co ma powstać |
+- **Stack:** statyczny HTML + jeden plik CSS + mały JS, bez bibliotek. Generator `src/build.mjs` (Node, zero zależności) składa strony z danych w `src/data/*.json`. Polecenie: `node src/build.mjs`.
+- **Wyniki budowania:**
+  - `site/` — właściwy szablon (otwórz `site/index.html`), zasoby w `site/assets/`;
+  - `podglad/` — każda strona jako jeden samodzielny plik (style, fonty i zdjęcia w środku), do podglądu w aplikacjach otwierających sam plik HTML.
+- **Strony (10):** strona główna, oferta (9 grup, wszystkie kategorie ze starej strony), kategoria „Zawiasy” z filtrami, karta produktu FUTURA PK-1600, do pobrania, gdzie kupić (filtr kraju, miasta, statusu), o firmie, kontakt z formularzem zapytania (walidacja + `mailto:`), polityka prywatności, 404.
+- **Dane:** 36 prawdziwych produktów ATM (nazwy, kody, zdjęcia), drzewo kategorii, listy katalogów, instrukcji, certyfikatów i brył 3D. Mapa przekierowań ze starych adresów: `docs/przekierowania.csv`.
+- **Kierunek wizualny:** karta katalogowa / rysunek techniczny. Czerń i zieleń z logo (`#009640`, do tekstu `#00702f`), białe tło pod zdjęcia produktów, chłodna szarość płyty `#eceeed`, linie `#c6cccf`. Jeden krój: Archivo o zmiennej szerokości (wąski do nagłówków i kodów). Wyróżnik: hero ze zdjęciem szuflady FUTURA i liniami wymiarowymi (L 450 mm, H 90 mm, do 40 kg, 80 000 cykli), które rysują się raz po wejściu na stronę.
+- **Kontekst marki:** `.agents/product-marketing.md` (szkic v1 z lukami), inwentaryzacja starej strony: `docs/stara-strona.md`, decyzje: `docs/decyzje.md`.
+
+## Ustalenia
+
+- Samodzielny szablon, bez Shopera. Na start tylko PL; szablon przygotowany na kolejne języki.
+- Profil firmy opisujemy neutralnie, dopóki ATM nie potwierdzi, czy produkuje, czy jest marką lub dystrybutorem.
+- Odbiorcy: producenci mebli, stolarnie, studia kuchenne, hurtownie; klienci indywidualni trafiają do „Gdzie kupić”.
+- Główna akcja: zapytanie ofertowe; druga: znalezienie partnera.
+
+## Skille i kolejność dalszej pracy
+
+| Etap | Skill | Wynik |
 |---|---|---|
-| 0. Materiał źródłowy | — | `docs/stara-strona.md`: pełna mapa i treści obecnej atm.info.pl (z sieci, jeśli host jest dozwolony; inaczej z tekstów i zrzutów, które wkleję) |
-| 1. Kontekst produktu | `product-marketing` (+ `customer-research`, `competitors` / `competitor-profiling`) | `.agents/product-marketing.md`: oferta, klienci, problemy, wyróżniki, konkurencja |
-| 2. Kontekst designu | `impeccable` → `/impeccable init` | `PRODUCT.md` (dla kogo, cel, ograniczenia) |
-| 3. Architektura | `site-architecture`, `zizi-skills:information-architecture` | `docs/mapa-strony.md`: lista podstron, zadanie każdej, nawigacja, ścieżka do kontaktu |
-| 4. SEO | `seo-audit`, `ai-seo`, `schema`, (`programmatic-seo` tylko gdy uzasadnione) | słowa kluczowe na podstronę, tytuły, opisy, przekierowania 301 ze starych URL-i, JSON-LD |
-| 5. Teksty | `copywriting`, `marketing-psychology`, `cro`, potem `copy-editing`; `zizi-skills:plain-language` do mikrocopy | `content/*.md`: komplet tekstów każdej podstrony, nagłówki, CTA, formularz, stopka |
-| 6. Kierunek wizualny | `frontend-design:frontend-design`, `zizi-skills:design-guide` (/design), `impeccable` (`shape`, `reference/new-work-world.md`) | 2–3 kierunki do wyboru (moodboard słowny + paleta + para fontów + 1 makieta hero), po mojej decyzji `DESIGN.md` z tokenami |
-| 7. Grafika | `zizi-skills:design-assets` | logo w SVG (lub odświeżenie istniejącego), favicon, obraz OG, ilustracje / kadry zdjęć |
-| 8. Budowa | `anthropic-skills:web-artifacts-builder` (React + TypeScript + Tailwind + shadcn/ui, bundlowanie do jednego pliku), `zizi-skills:frontend` | działający szablon, patrz „Stack” |
-| 9. Szlif | `/impeccable critique`, `audit`, `typeset`, `layout`, `adapt`, `harden`, `polish`, `optimize` | poprawki P0–P2 z raportów, sekcja po sekcji |
-| 10. Kontrola | `copy-editing`, `seo-audit`, `/impeccable audit` | `docs/checklista-publikacji.md` |
-
-Skille z `coreyhaines31/marketingskills` czytają najpierw `.agents/product-marketing.md` — dlatego etap 1 jest obowiązkowy przed tekstami.
-
-## Stack (offline) — stan na 2026-12-10
-
-- Czysty HTML + jeden plik CSS + mały skrypt JS, bez bibliotek i bez CDN. Strona otwiera się podwójnym kliknięciem w `site/index.html`.
-- Strony składa generator `src/build.mjs` (Node, zero zależności) z danych w `src/data/*.json`. Po zmianie danych: `node src/build.mjs`.
-- Zamiast React + bundla z `web-artifacts-builder` wybraliśmy statyczny HTML: szablon ma działać z `file://`, być łatwy do edycji i do przeniesienia na dowolny CMS lub sklep.
-- Wszystkie adresy w szablonie są testowe (`atm.test`, `kontakt@atm.test`, linki social `#`), żeby nic nie łączyło się z internetem. Prawdziwe wartości są w `src/data/firma.json` → `_docelowo`.
-- Formularz: walidacja w przeglądarce + otwarcie wiadomości w programie pocztowym (`mailto:`); wysyłka przez serwer przy wdrożeniu.
-
-## Struktura repo
-
-```
-.claude/skills/       skille (impeccable + marketingskills)
-src/build.mjs         generator stron
-src/data/             dane: kategorie, produkty, firma, pliki do pobrania
-site/                 gotowa strona offline (otwórz site/index.html)
-.agents/              kontekst produktu dla skilli marketingowych
-docs/                 stara strona, mapa, braki, decyzje, checklista
-PRODUCT.md DESIGN.md  kontekst dla impeccable
-```
+| Braki w danych | — | odpowiedzi ATM wpisane do `src/data/` i `.agents/product-marketing.md` (`docs/braki.md`) |
+| Kontekst marki | `product-marketing`, `customer-research`, `competitor-profiling` | kontekst v2: ICP, konkurencja, wyróżniki, język klientów |
+| Architektura | `site-architecture`, `zizi-skills:information-architecture` | `docs/mapa-strony.md`, czy dodać stronę „Dla firm / zostań partnerem” |
+| Teksty | `copywriting`, `marketing-psychology`, `cro`, potem `copy-editing`, `zizi-skills:plain-language` | dopracowane teksty wszystkich stron |
+| SEO | `seo-audit`, `ai-seo`, `schema` | tytuły, opisy, JSON-LD, przekierowania 301 |
+| Wygląd | `impeccable` (`critique`, `audit`, `typeset`, `layout`, `adapt`, `polish`), `frontend-design`, `zizi-skills:design-guide` | poprawki P0–P2 sekcja po sekcji |
+| Grafika | `zizi-skills:design-assets` | logo w SVG, favicon, obraz OG |
+| Skala | `programmatic-seo` (tylko gdy uzasadnione) | generowanie pozostałych kategorii i produktów z eksportu danych |
+| Kontrola | `copy-editing`, `seo-audit`, `/impeccable audit` | `docs/checklista-publikacji.md` |
 
 ## Sposób pracy
 
-- Przed etapami 3, 5 i 6 zadaj mi **jedną paczkę pytań** naraz, potem działaj samodzielnie.
-- Teksty piszesz **przed** kodem; kod pobiera je z `content/`.
-- Każdą sekcję po zbudowaniu oglądasz w przeglądarce (Playwright, 390 px i 1440 px) i poprawiasz, zanim przejdziesz dalej.
-- Po każdym etapie: krótki raport (co zrobione, co czeka na mnie), wpis w `docs/decyzje.md`, commit i push na gałąź roboczą.
-- Nie publikujesz niczego poza repo bez mojej zgody.
+- Przed większym etapem zadaj mi jedną paczkę pytań, potem działaj samodzielnie.
+- Teksty zmieniaj w danych lub w `src/build.mjs`, nigdy ręcznie w `site/` ani `podglad/` (te foldery się nadpisują).
+- Po każdej zmianie: `node src/build.mjs`, zrzuty w Playwright z `file://` (390 px i 1440 px), sprawdzenie, że nie ma żadnych zapytań do sieci ani błędów w konsoli.
+- Po każdym etapie: krótki raport, wpis w `docs/decyzje.md`, commit i push.
+- Nie publikuj niczego poza repo bez mojej zgody.
 
-## Pierwsze zadanie
+## Następne zadanie
 
-Zacznij od etapu 0 i 1: zbierz treści obecnej strony atm.info.pl, uzupełnij `.agents/product-marketing.md`, a potem zadaj mi pytania potrzebne do architektury i tekstów.
+Przejdź przez `docs/braki.md` i zadaj mi pytania o brakujące dane. Potem dopracuj teksty strony głównej i „O firmie”.
